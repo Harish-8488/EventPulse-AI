@@ -1,0 +1,501 @@
+event_type,location_type,day,weather,expected_visitors,event_duration,ticket_status,crowd_level
+Concert,Indoor,Weekend,Sunny,1928,3,Sold Out,HIGH
+Concert,Indoor,Weekend,Sunny,344,2,Available,LOW
+Sports,Indoor,Weekday,Rainy,4564,7,Available,HIGH
+Festival,Outdoor,Weekday,Sunny,3562,6,Selling Fast,HIGH
+Sports,Indoor,Weekend,Sunny,859,7,Available,LOW
+Exhibition,Outdoor,Weekend,Sunny,3863,9,Available,HIGH
+Festival,Indoor,Weekend,Rainy,3062,10,Available,HIGH
+Concert,Indoor,Weekday,Cloudy,753,4,Available,LOW
+Festival,Outdoor,Weekend,Rainy,3088,3,Selling Fast,HIGH
+Exhibition,Indoor,Weekend,Rainy,684,10,Sold Out,MEDIUM
+Sports,Indoor,Weekday,Cloudy,3208,5,Sold Out,HIGH
+Conference,Indoor,Weekend,Sunny,1976,1,Selling Fast,MEDIUM
+Festival,Outdoor,Weekday,Sunny,4746,12,Selling Fast,HIGH
+Sports,Outdoor,Weekend,Rainy,3858,3,Selling Fast,HIGH
+Sports,Indoor,Weekend,Rainy,4888,7,Sold Out,HIGH
+Festival,Outdoor,Weekday,Sunny,4274,8,Available,HIGH
+Concert,Indoor,Weekday,Rainy,1410,11,Selling Fast,MEDIUM
+Conference,Indoor,Weekend,Cloudy,4981,8,Sold Out,HIGH
+Exhibition,Indoor,Weekday,Rainy,4498,5,Sold Out,HIGH
+Exhibition,Indoor,Weekend,Cloudy,1395,8,Available,MEDIUM
+Exhibition,Indoor,Weekday,Rainy,2544,11,Sold Out,HIGH
+Conference,Indoor,Weekday,Cloudy,1423,9,Sold Out,MEDIUM
+Concert,Outdoor,Weekend,Sunny,1016,6,Selling Fast,MEDIUM
+Sports,Indoor,Weekday,Rainy,745,2,Sold Out,LOW
+Festival,Indoor,Weekday,Sunny,3993,9,Available,HIGH
+Exhibition,Outdoor,Weekday,Rainy,1747,12,Selling Fast,MEDIUM
+Festival,Outdoor,Weekend,Rainy,3798,2,Available,HIGH
+Sports,Indoor,Weekend,Sunny,4919,9,Available,HIGH
+Conference,Indoor,Weekday,Sunny,582,4,Available,LOW
+Concert,Outdoor,Weekday,Rainy,2049,5,Sold Out,MEDIUM
+Festival,Indoor,Weekday,Rainy,4777,10,Selling Fast,HIGH
+Sports,Outdoor,Weekend,Sunny,872,2,Sold Out,MEDIUM
+Festival,Outdoor,Weekend,Cloudy,3925,12,Available,HIGH
+Concert,Indoor,Weekend,Rainy,2879,2,Available,HIGH
+Sports,Indoor,Weekend,Sunny,3556,3,Selling Fast,HIGH
+Festival,Indoor,Weekday,Cloudy,4608,2,Available,HIGH
+Conference,Indoor,Weekday,Sunny,1462,7,Selling Fast,MEDIUM
+Festival,Indoor,Weekend,Sunny,1448,7,Available,MEDIUM
+Festival,Outdoor,Weekend,Cloudy,3565,12,Sold Out,HIGH
+Conference,Outdoor,Weekday,Sunny,2530,4,Available,MEDIUM
+Conference,Indoor,Weekend,Sunny,510,10,Selling Fast,LOW
+Conference,Indoor,Weekday,Rainy,756,3,Available,LOW
+Conference,Indoor,Weekday,Cloudy,1082,10,Available,LOW
+Conference,Indoor,Weekday,Cloudy,4881,10,Sold Out,HIGH
+Exhibition,Outdoor,Weekday,Rainy,2673,4,Selling Fast,MEDIUM
+Festival,Indoor,Weekend,Cloudy,2690,2,Available,HIGH
+Festival,Indoor,Weekday,Rainy,1846,9,Selling Fast,MEDIUM
+Sports,Outdoor,Weekday,Sunny,3127,5,Available,HIGH
+Festival,Outdoor,Weekday,Rainy,4643,5,Sold Out,HIGH
+Concert,Indoor,Weekend,Sunny,976,12,Sold Out,MEDIUM
+Sports,Outdoor,Weekend,Rainy,1825,12,Selling Fast,MEDIUM
+Sports,Outdoor,Weekend,Cloudy,516,2,Sold Out,MEDIUM
+Festival,Outdoor,Weekday,Sunny,2832,3,Sold Out,HIGH
+Exhibition,Indoor,Weekend,Rainy,3603,9,Available,HIGH
+Concert,Indoor,Weekday,Rainy,395,6,Sold Out,LOW
+Conference,Indoor,Weekend,Sunny,442,5,Selling Fast,LOW
+Concert,Outdoor,Weekday,Rainy,2144,11,Available,MEDIUM
+Exhibition,Outdoor,Weekday,Sunny,1431,3,Selling Fast,MEDIUM
+Concert,Indoor,Weekend,Cloudy,2132,5,Available,MEDIUM
+Concert,Outdoor,Weekday,Cloudy,1922,4,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekday,Sunny,293,11,Available,LOW
+Festival,Outdoor,Weekend,Sunny,2386,6,Sold Out,HIGH
+Conference,Outdoor,Weekend,Sunny,1044,5,Available,LOW
+Conference,Outdoor,Weekday,Sunny,4987,7,Selling Fast,HIGH
+Exhibition,Outdoor,Weekday,Cloudy,4823,4,Selling Fast,HIGH
+Concert,Outdoor,Weekday,Rainy,4510,11,Sold Out,HIGH
+Sports,Outdoor,Weekend,Sunny,2804,10,Selling Fast,HIGH
+Concert,Outdoor,Weekend,Rainy,3445,6,Selling Fast,HIGH
+Exhibition,Indoor,Weekday,Cloudy,3205,11,Sold Out,HIGH
+Sports,Outdoor,Weekend,Rainy,103,5,Selling Fast,LOW
+Sports,Outdoor,Weekend,Cloudy,3719,8,Sold Out,HIGH
+Sports,Outdoor,Weekday,Rainy,794,5,Sold Out,LOW
+Conference,Outdoor,Weekday,Sunny,2642,4,Available,MEDIUM
+Sports,Indoor,Weekday,Sunny,3992,10,Available,HIGH
+Festival,Outdoor,Weekday,Rainy,3245,8,Selling Fast,HIGH
+Sports,Indoor,Weekday,Sunny,3582,4,Available,HIGH
+Conference,Outdoor,Weekday,Rainy,2141,2,Selling Fast,MEDIUM
+Sports,Outdoor,Weekend,Cloudy,4235,7,Sold Out,HIGH
+Festival,Indoor,Weekend,Cloudy,2223,4,Sold Out,HIGH
+Exhibition,Outdoor,Weekday,Cloudy,3703,2,Sold Out,HIGH
+Exhibition,Indoor,Weekend,Cloudy,2719,9,Available,HIGH
+Sports,Indoor,Weekday,Cloudy,1351,12,Available,MEDIUM
+Concert,Outdoor,Weekend,Cloudy,4545,8,Selling Fast,HIGH
+Concert,Indoor,Weekend,Cloudy,4884,12,Available,HIGH
+Conference,Outdoor,Weekend,Sunny,2981,5,Selling Fast,HIGH
+Festival,Indoor,Weekend,Sunny,2335,7,Selling Fast,HIGH
+Concert,Outdoor,Weekend,Rainy,3412,12,Available,HIGH
+Festival,Indoor,Weekday,Cloudy,4948,10,Sold Out,HIGH
+Concert,Indoor,Weekend,Sunny,3882,3,Available,HIGH
+Exhibition,Outdoor,Weekend,Sunny,3824,6,Selling Fast,HIGH
+Festival,Outdoor,Weekend,Cloudy,770,8,Available,MEDIUM
+Conference,Indoor,Weekend,Sunny,662,11,Available,LOW
+Concert,Indoor,Weekday,Sunny,1348,4,Available,MEDIUM
+Festival,Indoor,Weekday,Cloudy,2199,6,Available,MEDIUM
+Conference,Indoor,Weekday,Cloudy,985,10,Available,LOW
+Exhibition,Outdoor,Weekend,Rainy,1724,2,Sold Out,MEDIUM
+Sports,Indoor,Weekend,Rainy,1091,10,Available,MEDIUM
+Exhibition,Outdoor,Weekend,Sunny,4244,11,Selling Fast,HIGH
+Concert,Outdoor,Weekend,Sunny,3651,6,Sold Out,HIGH
+Festival,Indoor,Weekend,Sunny,4374,11,Selling Fast,HIGH
+Conference,Outdoor,Weekend,Cloudy,4953,5,Selling Fast,HIGH
+Sports,Indoor,Weekend,Cloudy,2097,8,Sold Out,HIGH
+Conference,Outdoor,Weekend,Sunny,4149,6,Available,HIGH
+Festival,Indoor,Weekend,Cloudy,2888,5,Sold Out,HIGH
+Exhibition,Indoor,Weekday,Sunny,2077,12,Selling Fast,MEDIUM
+Festival,Indoor,Weekend,Rainy,4120,8,Available,HIGH
+Concert,Outdoor,Weekday,Cloudy,2093,5,Sold Out,MEDIUM
+Conference,Outdoor,Weekend,Rainy,4449,6,Selling Fast,HIGH
+Conference,Outdoor,Weekend,Rainy,3817,5,Selling Fast,HIGH
+Exhibition,Indoor,Weekday,Rainy,1677,6,Available,MEDIUM
+Conference,Indoor,Weekday,Sunny,4066,5,Sold Out,HIGH
+Conference,Outdoor,Weekday,Sunny,2526,4,Selling Fast,MEDIUM
+Sports,Outdoor,Weekday,Rainy,4475,3,Selling Fast,HIGH
+Concert,Indoor,Weekend,Rainy,1134,11,Selling Fast,MEDIUM
+Concert,Indoor,Weekend,Cloudy,4021,8,Selling Fast,HIGH
+Sports,Indoor,Weekend,Cloudy,1034,2,Selling Fast,MEDIUM
+Festival,Indoor,Weekday,Sunny,1322,10,Selling Fast,MEDIUM
+Concert,Indoor,Weekday,Rainy,3509,10,Sold Out,HIGH
+Conference,Indoor,Weekend,Cloudy,3726,5,Sold Out,HIGH
+Festival,Outdoor,Weekday,Rainy,912,4,Sold Out,MEDIUM
+Sports,Outdoor,Weekday,Sunny,2064,3,Sold Out,MEDIUM
+Concert,Indoor,Weekday,Cloudy,3790,12,Sold Out,HIGH
+Festival,Outdoor,Weekday,Sunny,2460,12,Selling Fast,HIGH
+Festival,Indoor,Weekday,Cloudy,4931,11,Available,HIGH
+Festival,Indoor,Weekday,Rainy,1320,5,Available,MEDIUM
+Concert,Indoor,Weekday,Cloudy,4974,12,Sold Out,HIGH
+Exhibition,Outdoor,Weekday,Cloudy,2591,12,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekend,Sunny,4999,1,Selling Fast,HIGH
+Exhibition,Outdoor,Weekday,Sunny,1975,11,Sold Out,MEDIUM
+Conference,Indoor,Weekend,Rainy,429,3,Selling Fast,LOW
+Conference,Outdoor,Weekend,Sunny,4895,7,Sold Out,HIGH
+Festival,Indoor,Weekend,Cloudy,3445,6,Selling Fast,HIGH
+Concert,Indoor,Weekend,Cloudy,4158,5,Sold Out,HIGH
+Festival,Indoor,Weekend,Sunny,2676,5,Selling Fast,HIGH
+Concert,Outdoor,Weekday,Rainy,4544,8,Selling Fast,HIGH
+Concert,Indoor,Weekend,Rainy,4183,11,Selling Fast,HIGH
+Concert,Indoor,Weekend,Rainy,1173,5,Selling Fast,MEDIUM
+Festival,Indoor,Weekday,Rainy,2060,12,Available,MEDIUM
+Exhibition,Indoor,Weekend,Sunny,1940,2,Selling Fast,MEDIUM
+Concert,Indoor,Weekend,Rainy,2490,9,Sold Out,HIGH
+Exhibition,Outdoor,Weekend,Cloudy,2096,8,Sold Out,MEDIUM
+Sports,Outdoor,Weekday,Rainy,4263,12,Available,HIGH
+Concert,Outdoor,Weekend,Cloudy,4259,5,Available,HIGH
+Exhibition,Outdoor,Weekend,Sunny,3758,9,Selling Fast,HIGH
+Exhibition,Outdoor,Weekend,Cloudy,2736,4,Sold Out,HIGH
+Sports,Outdoor,Weekday,Cloudy,457,6,Sold Out,LOW
+Festival,Outdoor,Weekend,Rainy,1346,8,Available,MEDIUM
+Sports,Outdoor,Weekday,Cloudy,916,9,Selling Fast,LOW
+Concert,Indoor,Weekend,Rainy,1364,2,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekend,Rainy,757,6,Sold Out,LOW
+Conference,Outdoor,Weekend,Rainy,4097,9,Available,HIGH
+Conference,Indoor,Weekday,Rainy,2454,4,Sold Out,MEDIUM
+Concert,Outdoor,Weekday,Rainy,923,8,Available,LOW
+Exhibition,Indoor,Weekday,Cloudy,559,5,Selling Fast,LOW
+Exhibition,Outdoor,Weekday,Sunny,4451,7,Sold Out,HIGH
+Sports,Indoor,Weekday,Sunny,3233,10,Sold Out,HIGH
+Sports,Outdoor,Weekday,Sunny,3877,11,Selling Fast,HIGH
+Festival,Outdoor,Weekday,Cloudy,2456,11,Sold Out,HIGH
+Sports,Indoor,Weekend,Cloudy,4913,5,Sold Out,HIGH
+Festival,Outdoor,Weekend,Cloudy,1731,7,Selling Fast,MEDIUM
+Concert,Indoor,Weekend,Rainy,3040,10,Selling Fast,HIGH
+Exhibition,Indoor,Weekend,Cloudy,166,10,Sold Out,LOW
+Concert,Outdoor,Weekend,Sunny,2986,4,Sold Out,HIGH
+Sports,Outdoor,Weekday,Rainy,895,11,Sold Out,LOW
+Concert,Outdoor,Weekend,Sunny,4847,6,Sold Out,HIGH
+Sports,Indoor,Weekend,Cloudy,3503,3,Available,HIGH
+Sports,Outdoor,Weekend,Sunny,2205,8,Selling Fast,HIGH
+Exhibition,Indoor,Weekend,Sunny,1253,4,Sold Out,MEDIUM
+Festival,Outdoor,Weekday,Cloudy,214,5,Sold Out,LOW
+Concert,Outdoor,Weekend,Rainy,2247,10,Selling Fast,HIGH
+Exhibition,Indoor,Weekday,Cloudy,305,10,Sold Out,LOW
+Exhibition,Indoor,Weekday,Rainy,3903,12,Selling Fast,HIGH
+Festival,Indoor,Weekday,Sunny,404,5,Selling Fast,LOW
+Concert,Indoor,Weekday,Rainy,1211,7,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekday,Cloudy,911,8,Sold Out,MEDIUM
+Festival,Outdoor,Weekday,Rainy,3135,4,Selling Fast,HIGH
+Festival,Indoor,Weekend,Sunny,3109,9,Sold Out,HIGH
+Exhibition,Indoor,Weekend,Cloudy,1654,2,Selling Fast,MEDIUM
+Concert,Indoor,Weekday,Sunny,2832,4,Available,HIGH
+Conference,Indoor,Weekday,Rainy,1797,10,Available,MEDIUM
+Sports,Outdoor,Weekday,Rainy,123,5,Available,LOW
+Sports,Outdoor,Weekday,Sunny,311,3,Available,LOW
+Exhibition,Indoor,Weekend,Sunny,1527,5,Available,MEDIUM
+Sports,Outdoor,Weekday,Rainy,620,8,Selling Fast,LOW
+Exhibition,Indoor,Weekend,Rainy,1914,10,Available,MEDIUM
+Conference,Outdoor,Weekend,Rainy,355,1,Selling Fast,LOW
+Festival,Outdoor,Weekday,Cloudy,3733,2,Available,HIGH
+Exhibition,Indoor,Weekday,Sunny,2352,10,Sold Out,MEDIUM
+Conference,Outdoor,Weekend,Rainy,4446,5,Selling Fast,HIGH
+Conference,Outdoor,Weekday,Rainy,1037,11,Sold Out,LOW
+Conference,Indoor,Weekend,Cloudy,1971,7,Selling Fast,MEDIUM
+Festival,Outdoor,Weekend,Rainy,878,6,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekend,Sunny,3985,2,Available,HIGH
+Concert,Indoor,Weekend,Sunny,3152,3,Sold Out,HIGH
+Concert,Outdoor,Weekday,Cloudy,2996,11,Selling Fast,HIGH
+Concert,Outdoor,Weekend,Cloudy,948,10,Sold Out,MEDIUM
+Sports,Indoor,Weekend,Sunny,986,6,Sold Out,MEDIUM
+Exhibition,Indoor,Weekend,Rainy,1952,7,Sold Out,MEDIUM
+Conference,Indoor,Weekend,Sunny,1577,5,Sold Out,MEDIUM
+Exhibition,Outdoor,Weekend,Sunny,1586,3,Sold Out,MEDIUM
+Festival,Indoor,Weekday,Rainy,351,2,Sold Out,LOW
+Conference,Indoor,Weekend,Cloudy,3816,6,Available,HIGH
+Exhibition,Outdoor,Weekend,Rainy,4984,2,Available,HIGH
+Sports,Indoor,Weekday,Rainy,768,5,Selling Fast,LOW
+Festival,Outdoor,Weekend,Cloudy,2337,4,Sold Out,HIGH
+Concert,Outdoor,Weekend,Sunny,2420,11,Sold Out,HIGH
+Conference,Outdoor,Weekend,Sunny,1906,7,Sold Out,MEDIUM
+Concert,Indoor,Weekday,Cloudy,1830,3,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekday,Sunny,4174,12,Selling Fast,HIGH
+Sports,Indoor,Weekend,Rainy,1985,9,Sold Out,HIGH
+Exhibition,Indoor,Weekend,Rainy,446,7,Available,LOW
+Festival,Indoor,Weekend,Rainy,3616,10,Selling Fast,HIGH
+Festival,Outdoor,Weekday,Cloudy,270,6,Available,LOW
+Conference,Outdoor,Weekend,Sunny,3677,2,Available,HIGH
+Festival,Outdoor,Weekday,Cloudy,2641,12,Selling Fast,HIGH
+Sports,Outdoor,Weekday,Sunny,4281,11,Available,HIGH
+Conference,Indoor,Weekend,Cloudy,1309,4,Available,MEDIUM
+Sports,Outdoor,Weekday,Sunny,1352,11,Available,MEDIUM
+Sports,Outdoor,Weekend,Rainy,4847,8,Sold Out,HIGH
+Conference,Outdoor,Weekend,Sunny,3702,2,Selling Fast,HIGH
+Festival,Outdoor,Weekend,Rainy,560,6,Sold Out,MEDIUM
+Concert,Outdoor,Weekend,Cloudy,408,1,Selling Fast,LOW
+Exhibition,Indoor,Weekday,Rainy,4966,9,Selling Fast,HIGH
+Festival,Indoor,Weekend,Rainy,1642,6,Sold Out,MEDIUM
+Festival,Indoor,Weekday,Cloudy,947,6,Sold Out,MEDIUM
+Concert,Indoor,Weekday,Sunny,3686,8,Sold Out,HIGH
+Conference,Indoor,Weekend,Cloudy,2417,7,Selling Fast,HIGH
+Exhibition,Indoor,Weekend,Sunny,2800,2,Sold Out,HIGH
+Festival,Outdoor,Weekend,Rainy,1331,6,Available,MEDIUM
+Conference,Indoor,Weekend,Cloudy,3310,3,Sold Out,HIGH
+Concert,Outdoor,Weekend,Rainy,2790,3,Sold Out,HIGH
+Conference,Indoor,Weekend,Rainy,3064,1,Selling Fast,HIGH
+Exhibition,Indoor,Weekday,Cloudy,4083,4,Available,HIGH
+Sports,Indoor,Weekday,Cloudy,928,9,Sold Out,MEDIUM
+Conference,Indoor,Weekend,Rainy,1173,10,Selling Fast,MEDIUM
+Sports,Indoor,Weekday,Rainy,1456,12,Selling Fast,MEDIUM
+Concert,Outdoor,Weekend,Rainy,2045,8,Sold Out,HIGH
+Exhibition,Outdoor,Weekday,Rainy,2059,5,Selling Fast,MEDIUM
+Sports,Outdoor,Weekend,Cloudy,2408,7,Sold Out,HIGH
+Conference,Outdoor,Weekday,Sunny,1233,5,Available,LOW
+Festival,Outdoor,Weekday,Rainy,4326,2,Selling Fast,HIGH
+Concert,Indoor,Weekend,Cloudy,4305,3,Selling Fast,HIGH
+Concert,Indoor,Weekend,Cloudy,318,7,Available,LOW
+Festival,Outdoor,Weekday,Cloudy,768,6,Available,LOW
+Concert,Outdoor,Weekday,Rainy,2846,3,Available,MEDIUM
+Concert,Outdoor,Weekend,Rainy,1236,12,Selling Fast,MEDIUM
+Festival,Indoor,Weekday,Sunny,2196,4,Available,MEDIUM
+Conference,Outdoor,Weekday,Cloudy,2046,5,Available,MEDIUM
+Concert,Indoor,Weekend,Rainy,3844,2,Available,HIGH
+Festival,Indoor,Weekday,Rainy,1276,5,Selling Fast,MEDIUM
+Concert,Outdoor,Weekday,Rainy,3512,3,Sold Out,HIGH
+Concert,Outdoor,Weekday,Rainy,4557,9,Sold Out,HIGH
+Conference,Indoor,Weekend,Cloudy,456,11,Selling Fast,LOW
+Exhibition,Outdoor,Weekday,Cloudy,653,6,Available,LOW
+Concert,Outdoor,Weekday,Sunny,2986,9,Selling Fast,HIGH
+Sports,Outdoor,Weekend,Rainy,1593,3,Available,MEDIUM
+Festival,Indoor,Weekend,Sunny,458,4,Available,LOW
+Exhibition,Outdoor,Weekend,Rainy,3978,5,Available,HIGH
+Sports,Outdoor,Weekend,Sunny,2819,5,Available,HIGH
+Exhibition,Outdoor,Weekend,Rainy,3702,7,Selling Fast,HIGH
+Sports,Outdoor,Weekend,Cloudy,4353,5,Available,HIGH
+Festival,Indoor,Weekend,Rainy,1578,9,Selling Fast,MEDIUM
+Exhibition,Indoor,Weekday,Cloudy,2521,5,Selling Fast,MEDIUM
+Conference,Outdoor,Weekday,Rainy,3736,6,Selling Fast,HIGH
+Concert,Outdoor,Weekend,Cloudy,569,2,Sold Out,MEDIUM
+Festival,Outdoor,Weekday,Sunny,1269,10,Sold Out,MEDIUM
+Festival,Indoor,Weekday,Sunny,2033,11,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekday,Rainy,1356,11,Selling Fast,LOW
+Exhibition,Outdoor,Weekend,Sunny,4801,3,Sold Out,HIGH
+Exhibition,Outdoor,Weekend,Rainy,2383,4,Available,MEDIUM
+Concert,Indoor,Weekend,Rainy,3270,9,Available,HIGH
+Exhibition,Outdoor,Weekend,Sunny,2439,12,Selling Fast,HIGH
+Sports,Indoor,Weekday,Sunny,3803,3,Sold Out,HIGH
+Festival,Indoor,Weekend,Rainy,2946,12,Available,HIGH
+Conference,Outdoor,Weekend,Sunny,1526,6,Sold Out,MEDIUM
+Sports,Indoor,Weekday,Sunny,2039,8,Available,MEDIUM
+Exhibition,Outdoor,Weekend,Rainy,1163,10,Available,LOW
+Concert,Outdoor,Weekend,Rainy,4021,9,Selling Fast,HIGH
+Festival,Indoor,Weekday,Cloudy,707,8,Selling Fast,LOW
+Conference,Outdoor,Weekday,Rainy,4915,3,Available,HIGH
+Festival,Indoor,Weekday,Rainy,1353,5,Available,MEDIUM
+Sports,Outdoor,Weekday,Cloudy,4350,5,Available,HIGH
+Exhibition,Indoor,Weekend,Sunny,2580,10,Sold Out,HIGH
+Concert,Indoor,Weekday,Sunny,2865,10,Available,HIGH
+Concert,Indoor,Weekday,Rainy,4824,5,Sold Out,HIGH
+Sports,Outdoor,Weekday,Cloudy,4569,5,Sold Out,HIGH
+Exhibition,Outdoor,Weekday,Rainy,3426,5,Selling Fast,HIGH
+Concert,Indoor,Weekday,Cloudy,3504,8,Selling Fast,HIGH
+Sports,Outdoor,Weekday,Cloudy,2715,12,Selling Fast,HIGH
+Festival,Indoor,Weekend,Rainy,4701,2,Selling Fast,HIGH
+Sports,Outdoor,Weekday,Cloudy,3783,4,Available,HIGH
+Concert,Indoor,Weekend,Cloudy,3525,4,Available,HIGH
+Exhibition,Outdoor,Weekday,Sunny,4181,9,Selling Fast,HIGH
+Festival,Outdoor,Weekend,Sunny,837,7,Sold Out,MEDIUM
+Festival,Indoor,Weekday,Rainy,2990,1,Available,HIGH
+Exhibition,Outdoor,Weekend,Cloudy,4496,1,Available,HIGH
+Festival,Indoor,Weekend,Rainy,3096,7,Selling Fast,HIGH
+Concert,Outdoor,Weekday,Rainy,4702,4,Selling Fast,HIGH
+Conference,Outdoor,Weekday,Cloudy,4230,8,Sold Out,HIGH
+Exhibition,Indoor,Weekday,Sunny,3326,6,Selling Fast,HIGH
+Conference,Outdoor,Weekday,Sunny,4270,7,Sold Out,HIGH
+Concert,Indoor,Weekday,Sunny,2828,8,Sold Out,HIGH
+Festival,Indoor,Weekday,Cloudy,2709,3,Selling Fast,HIGH
+Conference,Outdoor,Weekend,Rainy,4275,9,Selling Fast,HIGH
+Conference,Outdoor,Weekend,Sunny,3117,6,Sold Out,HIGH
+Concert,Outdoor,Weekend,Rainy,318,10,Selling Fast,LOW
+Exhibition,Indoor,Weekday,Rainy,4035,3,Sold Out,HIGH
+Conference,Outdoor,Weekday,Rainy,2084,1,Sold Out,MEDIUM
+Concert,Indoor,Weekday,Cloudy,2669,7,Available,HIGH
+Festival,Indoor,Weekend,Rainy,3963,12,Sold Out,HIGH
+Concert,Indoor,Weekday,Rainy,2762,11,Selling Fast,HIGH
+Conference,Outdoor,Weekend,Sunny,3865,9,Selling Fast,HIGH
+Conference,Outdoor,Weekend,Rainy,4066,4,Available,HIGH
+Exhibition,Outdoor,Weekday,Cloudy,2467,12,Available,MEDIUM
+Festival,Outdoor,Weekend,Cloudy,4691,12,Selling Fast,HIGH
+Exhibition,Indoor,Weekend,Cloudy,2927,3,Selling Fast,HIGH
+Concert,Outdoor,Weekday,Cloudy,3723,11,Selling Fast,HIGH
+Festival,Indoor,Weekday,Rainy,2321,9,Sold Out,HIGH
+Exhibition,Indoor,Weekday,Rainy,4907,4,Available,HIGH
+Concert,Indoor,Weekday,Sunny,920,7,Selling Fast,MEDIUM
+Festival,Indoor,Weekday,Sunny,4608,3,Selling Fast,HIGH
+Festival,Outdoor,Weekday,Cloudy,2731,5,Sold Out,HIGH
+Concert,Indoor,Weekday,Rainy,405,3,Selling Fast,LOW
+Sports,Indoor,Weekend,Cloudy,1626,12,Selling Fast,MEDIUM
+Concert,Indoor,Weekend,Rainy,979,6,Selling Fast,MEDIUM
+Festival,Outdoor,Weekday,Rainy,3934,5,Available,HIGH
+Concert,Outdoor,Weekday,Rainy,3859,11,Selling Fast,HIGH
+Sports,Indoor,Weekend,Cloudy,4751,11,Available,HIGH
+Sports,Outdoor,Weekend,Rainy,2786,2,Selling Fast,HIGH
+Concert,Indoor,Weekday,Cloudy,2750,4,Available,HIGH
+Exhibition,Outdoor,Weekday,Cloudy,2287,6,Selling Fast,MEDIUM
+Conference,Indoor,Weekend,Rainy,3045,12,Available,HIGH
+Concert,Indoor,Weekend,Cloudy,1408,7,Sold Out,MEDIUM
+Conference,Outdoor,Weekday,Rainy,2516,6,Sold Out,MEDIUM
+Sports,Indoor,Weekday,Cloudy,1354,8,Sold Out,MEDIUM
+Conference,Outdoor,Weekend,Rainy,4599,8,Sold Out,HIGH
+Sports,Indoor,Weekday,Rainy,3759,9,Sold Out,HIGH
+Exhibition,Indoor,Weekday,Sunny,4586,9,Available,HIGH
+Conference,Indoor,Weekday,Cloudy,4362,8,Available,HIGH
+Sports,Outdoor,Weekday,Rainy,3749,1,Selling Fast,HIGH
+Sports,Outdoor,Weekend,Rainy,572,9,Selling Fast,LOW
+Exhibition,Indoor,Weekend,Cloudy,124,12,Available,LOW
+Conference,Indoor,Weekday,Cloudy,2922,12,Available,HIGH
+Conference,Indoor,Weekday,Cloudy,359,5,Selling Fast,LOW
+Sports,Indoor,Weekend,Cloudy,3233,8,Selling Fast,HIGH
+Festival,Indoor,Weekday,Rainy,2948,2,Available,HIGH
+Conference,Outdoor,Weekday,Rainy,1924,1,Available,MEDIUM
+Exhibition,Outdoor,Weekend,Rainy,3207,4,Available,HIGH
+Festival,Outdoor,Weekday,Cloudy,1644,12,Available,MEDIUM
+Concert,Outdoor,Weekday,Sunny,1788,2,Available,MEDIUM
+Conference,Indoor,Weekend,Rainy,498,4,Sold Out,LOW
+Concert,Outdoor,Weekend,Sunny,4521,4,Available,HIGH
+Sports,Outdoor,Weekday,Rainy,4819,6,Sold Out,HIGH
+Conference,Outdoor,Weekday,Cloudy,1273,11,Sold Out,MEDIUM
+Sports,Outdoor,Weekend,Cloudy,599,9,Sold Out,MEDIUM
+Sports,Outdoor,Weekend,Sunny,2921,11,Sold Out,HIGH
+Festival,Outdoor,Weekend,Cloudy,1322,5,Selling Fast,MEDIUM
+Sports,Outdoor,Weekday,Sunny,2563,12,Available,MEDIUM
+Festival,Indoor,Weekend,Cloudy,4665,9,Available,HIGH
+Festival,Indoor,Weekend,Sunny,2805,11,Available,HIGH
+Festival,Outdoor,Weekday,Rainy,1660,1,Selling Fast,MEDIUM
+Festival,Indoor,Weekday,Sunny,4913,12,Sold Out,HIGH
+Conference,Indoor,Weekend,Sunny,2827,5,Available,HIGH
+Sports,Indoor,Weekday,Rainy,4023,4,Sold Out,HIGH
+Conference,Indoor,Weekend,Sunny,4622,6,Selling Fast,HIGH
+Festival,Outdoor,Weekend,Cloudy,2242,6,Sold Out,HIGH
+Festival,Outdoor,Weekday,Rainy,3946,6,Available,HIGH
+Exhibition,Outdoor,Weekend,Sunny,4708,4,Sold Out,HIGH
+Sports,Indoor,Weekend,Rainy,4884,10,Sold Out,HIGH
+Festival,Outdoor,Weekday,Sunny,2802,4,Selling Fast,HIGH
+Conference,Indoor,Weekend,Rainy,2865,5,Selling Fast,HIGH
+Festival,Outdoor,Weekday,Rainy,2985,3,Available,HIGH
+Conference,Outdoor,Weekday,Rainy,581,9,Available,LOW
+Concert,Indoor,Weekday,Cloudy,1226,11,Available,MEDIUM
+Concert,Indoor,Weekday,Sunny,4242,8,Selling Fast,HIGH
+Concert,Outdoor,Weekend,Sunny,154,9,Sold Out,LOW
+Festival,Indoor,Weekday,Rainy,2350,9,Selling Fast,HIGH
+Concert,Outdoor,Weekday,Sunny,889,9,Available,LOW
+Sports,Indoor,Weekend,Cloudy,2289,7,Available,MEDIUM
+Exhibition,Outdoor,Weekend,Rainy,2092,12,Available,MEDIUM
+Exhibition,Indoor,Weekday,Sunny,3420,7,Selling Fast,HIGH
+Conference,Outdoor,Weekday,Rainy,177,12,Available,LOW
+Concert,Outdoor,Weekend,Rainy,2813,10,Available,HIGH
+Conference,Indoor,Weekday,Sunny,4743,8,Selling Fast,HIGH
+Concert,Indoor,Weekend,Rainy,4716,11,Available,HIGH
+Sports,Outdoor,Weekday,Sunny,4908,3,Sold Out,HIGH
+Festival,Indoor,Weekend,Sunny,4719,4,Sold Out,HIGH
+Festival,Outdoor,Weekend,Rainy,1246,12,Sold Out,MEDIUM
+Concert,Outdoor,Weekday,Sunny,3680,4,Available,HIGH
+Exhibition,Outdoor,Weekend,Sunny,2339,8,Selling Fast,MEDIUM
+Sports,Outdoor,Weekend,Cloudy,1621,11,Sold Out,MEDIUM
+Festival,Indoor,Weekend,Sunny,702,2,Selling Fast,MEDIUM
+Sports,Outdoor,Weekday,Rainy,3291,6,Selling Fast,HIGH
+Concert,Indoor,Weekday,Cloudy,3743,6,Selling Fast,HIGH
+Concert,Indoor,Weekday,Sunny,3630,8,Sold Out,HIGH
+Conference,Outdoor,Weekday,Sunny,834,6,Sold Out,LOW
+Concert,Outdoor,Weekend,Sunny,2490,7,Selling Fast,HIGH
+Concert,Indoor,Weekday,Rainy,3218,3,Available,HIGH
+Exhibition,Outdoor,Weekend,Cloudy,1295,2,Available,MEDIUM
+Festival,Outdoor,Weekend,Cloudy,4066,2,Selling Fast,HIGH
+Exhibition,Indoor,Weekend,Rainy,1701,8,Available,MEDIUM
+Sports,Outdoor,Weekday,Cloudy,2821,10,Selling Fast,HIGH
+Exhibition,Outdoor,Weekend,Cloudy,4969,3,Selling Fast,HIGH
+Exhibition,Indoor,Weekend,Cloudy,1555,7,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekday,Cloudy,3180,5,Selling Fast,HIGH
+Exhibition,Indoor,Weekday,Rainy,4569,3,Sold Out,HIGH
+Conference,Indoor,Weekend,Rainy,1817,8,Selling Fast,MEDIUM
+Concert,Outdoor,Weekend,Sunny,2580,4,Selling Fast,HIGH
+Sports,Outdoor,Weekend,Sunny,3778,10,Selling Fast,HIGH
+Conference,Outdoor,Weekend,Rainy,401,6,Sold Out,LOW
+Conference,Indoor,Weekday,Sunny,3008,3,Sold Out,HIGH
+Conference,Indoor,Weekend,Cloudy,3626,2,Available,HIGH
+Concert,Outdoor,Weekday,Rainy,4349,9,Sold Out,HIGH
+Conference,Indoor,Weekend,Cloudy,3304,8,Sold Out,HIGH
+Conference,Indoor,Weekend,Sunny,4054,2,Selling Fast,HIGH
+Festival,Indoor,Weekday,Rainy,1260,6,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekday,Rainy,4056,6,Selling Fast,HIGH
+Concert,Outdoor,Weekend,Cloudy,650,5,Available,LOW
+Concert,Indoor,Weekend,Rainy,995,11,Available,MEDIUM
+Sports,Indoor,Weekday,Cloudy,4686,7,Selling Fast,HIGH
+Sports,Outdoor,Weekday,Sunny,3640,7,Available,HIGH
+Conference,Indoor,Weekend,Rainy,3618,7,Available,HIGH
+Sports,Indoor,Weekend,Rainy,612,10,Available,LOW
+Conference,Indoor,Weekend,Cloudy,1714,8,Available,MEDIUM
+Exhibition,Outdoor,Weekend,Rainy,3283,10,Selling Fast,HIGH
+Conference,Indoor,Weekend,Cloudy,3850,10,Available,HIGH
+Exhibition,Indoor,Weekday,Cloudy,1065,4,Selling Fast,LOW
+Concert,Indoor,Weekend,Rainy,1258,9,Selling Fast,MEDIUM
+Festival,Indoor,Weekend,Cloudy,1621,8,Sold Out,MEDIUM
+Conference,Indoor,Weekday,Cloudy,2466,3,Available,MEDIUM
+Exhibition,Outdoor,Weekday,Cloudy,178,8,Available,LOW
+Sports,Outdoor,Weekend,Cloudy,4128,7,Sold Out,HIGH
+Festival,Outdoor,Weekday,Sunny,4731,1,Available,HIGH
+Exhibition,Indoor,Weekend,Sunny,4504,5,Available,HIGH
+Festival,Outdoor,Weekday,Rainy,1035,5,Sold Out,MEDIUM
+Exhibition,Indoor,Weekend,Rainy,1890,7,Available,MEDIUM
+Sports,Outdoor,Weekday,Cloudy,2252,6,Available,MEDIUM
+Festival,Indoor,Weekday,Sunny,4916,12,Selling Fast,HIGH
+Conference,Outdoor,Weekday,Rainy,1240,4,Available,LOW
+Concert,Outdoor,Weekend,Rainy,4513,3,Selling Fast,HIGH
+Exhibition,Outdoor,Weekend,Rainy,880,3,Selling Fast,LOW
+Concert,Outdoor,Weekday,Rainy,1187,4,Available,LOW
+Exhibition,Indoor,Weekend,Cloudy,1264,10,Sold Out,MEDIUM
+Exhibition,Outdoor,Weekend,Cloudy,718,11,Available,LOW
+Festival,Outdoor,Weekend,Cloudy,4098,6,Sold Out,HIGH
+Concert,Indoor,Weekend,Rainy,3034,2,Sold Out,HIGH
+Festival,Indoor,Weekend,Sunny,4152,5,Selling Fast,HIGH
+Exhibition,Outdoor,Weekday,Rainy,4075,6,Sold Out,HIGH
+Concert,Indoor,Weekday,Rainy,3864,1,Available,HIGH
+Sports,Outdoor,Weekend,Sunny,3604,4,Sold Out,HIGH
+Sports,Outdoor,Weekday,Cloudy,864,11,Selling Fast,LOW
+Exhibition,Indoor,Weekend,Rainy,1455,1,Selling Fast,MEDIUM
+Exhibition,Indoor,Weekend,Rainy,847,12,Available,LOW
+Concert,Indoor,Weekend,Sunny,1187,10,Available,MEDIUM
+Conference,Outdoor,Weekday,Sunny,2914,2,Selling Fast,HIGH
+Sports,Outdoor,Weekday,Sunny,3238,2,Sold Out,HIGH
+Concert,Indoor,Weekend,Cloudy,2551,3,Selling Fast,HIGH
+Sports,Indoor,Weekday,Rainy,4714,1,Sold Out,HIGH
+Sports,Outdoor,Weekend,Rainy,1845,11,Sold Out,MEDIUM
+Sports,Outdoor,Weekend,Sunny,810,2,Available,LOW
+Concert,Outdoor,Weekend,Cloudy,2676,3,Available,HIGH
+Exhibition,Indoor,Weekday,Rainy,2434,12,Available,MEDIUM
+Exhibition,Indoor,Weekday,Rainy,3309,5,Sold Out,HIGH
+Concert,Indoor,Weekend,Cloudy,1023,4,Selling Fast,MEDIUM
+Conference,Indoor,Weekday,Cloudy,2692,3,Selling Fast,MEDIUM
+Conference,Outdoor,Weekend,Rainy,1515,8,Available,MEDIUM
+Concert,Indoor,Weekday,Cloudy,1867,1,Available,MEDIUM
+Festival,Outdoor,Weekend,Cloudy,3395,2,Sold Out,HIGH
+Conference,Indoor,Weekend,Sunny,2638,2,Sold Out,HIGH
+Sports,Indoor,Weekend,Cloudy,4904,11,Sold Out,HIGH
+Concert,Outdoor,Weekend,Rainy,2054,1,Available,MEDIUM
+Concert,Outdoor,Weekday,Cloudy,550,5,Sold Out,LOW
+Sports,Indoor,Weekday,Rainy,1224,12,Available,MEDIUM
+Sports,Outdoor,Weekend,Rainy,4337,12,Selling Fast,HIGH
+Sports,Outdoor,Weekday,Rainy,2301,12,Available,MEDIUM
+Concert,Outdoor,Weekend,Cloudy,4391,2,Selling Fast,HIGH
+Conference,Indoor,Weekend,Cloudy,4284,6,Available,HIGH
+Festival,Indoor,Weekend,Sunny,2189,2,Sold Out,HIGH
+Concert,Indoor,Weekday,Sunny,200,4,Available,LOW
+Festival,Outdoor,Weekend,Sunny,1566,1,Sold Out,MEDIUM
+Festival,Indoor,Weekend,Sunny,3509,12,Selling Fast,HIGH
+Exhibition,Indoor,Weekend,Sunny,4212,11,Available,HIGH
+Sports,Indoor,Weekday,Cloudy,664,8,Selling Fast,LOW
+Exhibition,Outdoor,Weekday,Rainy,3841,1,Selling Fast,HIGH
+Sports,Outdoor,Weekend,Rainy,2087,8,Selling Fast,MEDIUM
+Conference,Outdoor,Weekday,Rainy,4577,4,Available,HIGH
+Concert,Outdoor,Weekday,Sunny,4536,6,Sold Out,HIGH
+Concert,Outdoor,Weekday,Rainy,3182,12,Sold Out,HIGH
+Exhibition,Indoor,Weekday,Rainy,2051,7,Selling Fast,MEDIUM
+Concert,Indoor,Weekend,Sunny,459,4,Sold Out,MEDIUM
+Festival,Outdoor,Weekend,Rainy,795,10,Available,LOW
+Conference,Indoor,Weekend,Sunny,4948,10,Available,HIGH
+Festival,Indoor,Weekday,Cloudy,2238,6,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekend,Cloudy,2013,2,Available,MEDIUM
+Sports,Indoor,Weekday,Sunny,1446,8,Selling Fast,MEDIUM
+Exhibition,Outdoor,Weekday,Rainy,3035,4,Selling Fast,HIGH
+Exhibition,Outdoor,Weekend,Sunny,840,3,Sold Out,MEDIUM
+Exhibition,Indoor,Weekday,Cloudy,1315,2,Sold Out,MEDIUM
+Sports,Outdoor,Weekend,Rainy,501,11,Selling Fast,LOW
+Exhibition,Indoor,Weekday,Cloudy,3804,9,Sold Out,HIGH

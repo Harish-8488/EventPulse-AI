@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08111f">
+    <title>EventPulse AI | Crowd Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">E</div>
+            <div>
+                <h2>EventPulse<span> AI</span></h2>
+                <small>CROWD INTELLIGENCE</small>
+            </div>
+        </div>
+
+        <div class="side-label">WORKSPACE</div>
+        <nav class="navigation">
+            <a href="#overview" class="nav-link active">
+                <span>▦</span> Overview
+            </a>
+            <a href="#predictor" class="nav-link">
+                <span>✦</span> Crowd Predictor
+            </a>
+            <a href="#analytics" class="nav-link">
+                <span>◫</span> Prediction Analytics
+            </a>
+            <a href="#history" class="nav-link">
+                <span>◷</span> Prediction History
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="system-card">
+                <div class="status-line">
+                    <span class="status-dot"></span>
+                    <strong id="apiStatus">Checking API...</strong>
+                </div>
+                <p>Machine learning service</p>
+                <small>FastAPI · Random Forest</small>
+            </div>
+            <div class="sidebar-footer">
+                LOCAL EVENT CROWD PREDICTOR<br>
+                Academic Prototype · 2026
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">WORKSPACE / OVERVIEW</div>
+                <h1>Event Intelligence Dashboard</h1>
+                <p>Understand event demand. Anticipate crowd levels.</p>
+            </div>
+            <div class="topbar-right">
+                <div class="live-indicator">
+                    <span class="status-dot"></span> SYSTEM ONLINE
+                </div>
+                <div class="profile-avatar">AI</div>
+            </div>
+        </header>
+
+        <!-- OVERVIEW -->
+        <section id="overview">
+            <div class="welcome-banner">
+                <div>
+                    <span class="eyebrow">SMART EVENT PLANNING PLATFORM</span>
+                    <h2>Predict crowds before<br>the event begins.</h2>
+                    <p>
+                        Use machine learning to estimate event crowd levels
+                        and support smarter event planning.
+                    </p>
+                    <a href="#predictor" class="primary-button">
+                        Start a prediction <span>→</span>
+                    </a>
+                </div>
+                <div class="banner-visual">
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+                    <div class="visual-center">✦</div>
+                    <div class="visual-tag tag-one">AI ANALYSIS</div>
+                    <div class="visual-tag tag-two">CROWD INSIGHTS</div>
+                </div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <h2>Platform overview</h2>
+                    <p>Your crowd prediction workspace at a glance.</p>
+                </div>
+            </div>
+
+            <div class="overview-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue">✦</div>
+                    <div class="stat-label">ML MODEL</div>
+                    <div class="stat-value">Random Forest</div>
+                    <div class="stat-note">Trained classification model</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">▤</div>
+                    <div class="stat-label">INPUT FEATURES</div>
+                    <div class="stat-value">07</div>
+                    <div class="stat-note">Event characteristics analysed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon cyan">◎</div>
+                    <div class="stat-label">PREDICTION CLASSES</div>
+                    <div class="stat-value">03</div>
+                    <div class="stat-note">Low · Medium · High</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green">◷</div>
+                    <div class="stat-label">YOUR PREDICTIONS</div>
+                    <div class="stat-value" id="totalPredictions">0</div>
+                    <div class="stat-note">Stored in this browser</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREDICTOR -->
+        <section id="predictor" class="content-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">MACHINE LEARNING ENGINE</span>
+                    <h2>Event Crowd Predictor</h2>
+                    <p>Enter event information to generate a crowd-level prediction.</p>
+                </div>
+                <span class="model-badge">✦ RANDOM FOREST MODEL</span>
+            </div>
+
+            <div class="prediction-layout">
+
+                <div class="panel input-panel">
+                    <div class="panel-heading">
+                        <div class="panel-icon">▤</div>
+                        <div>
+                            <h3>Event information</h3>
+                            <p>Provide the details for analysis.</p>
+                        </div>
+                    </div>
+
+                    <form id="predictionForm">
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label for="event_type">Event type</label>
+                                <select id="event_type" required>
+                                    <option value="">Select event type</option>
+                                    <option>Concert</option>
+                                    <option>Sports</option>
+                                    <option>Exhibition</option>
+                                    <option>Festival</option>
+                                    <option>Conference</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="location_type">Location type</label>
+                                <select id="location_type" required>
+                                    <option value="">Select location</option>
+                                    <option>Indoor</option>
+                                    <option>Outdoor</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="day">Event day</label>
+                                <select id="day" required>
+                                    <option value="">Select day</option>
+                                    <option>Weekday</option>
+                                    <option>Weekend</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="weather">Weather condition</label>
+                                <select id="weather" required>
+                                    <option value="">Select weather</option>
+                                    <option>Sunny</option>
+                                    <option>Cloudy</option>
+                                    <option>Rainy</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="expected_visitors">Expected visitors</label>
+                                <input type="number" id="expected_visitors"
+                                       min="100" max="5000"
+                                       placeholder="e.g. 2500" required>
+                                <small>Allowed range: 100–5,000</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="event_duration">Event duration (hours)</label>
+                                <input type="number" id="event_duration"
+                                       min="1" max="12"
+                                       placeholder="e.g. 5" required>
+                                <small>Allowed range: 1–12 hours</small>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="ticket_status">Ticket availability</label>
+                                <select id="ticket_status" required>
+                                    <option value="">Select ticket status</option>
+                                    <option>Available</option>
+                                    <option>Selling Fast</option>
+                                    <option>Sold Out</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div id="formError" class="error-message" role="alert"></div>
+
+                        <button type="submit" id="predictButton" class="predict-button">
+                            <span>✦</span> Analyse Crowd Level
+                            <span class="button-arrow">→</span>
+                        </button>
+
+                        <p class="privacy-note">
+                            ◆ Your entered details are sent to the local prediction API.
+                        </p>
+                    </form>
+                </div>
+
+                <!-- RESULT -->
+                <div class="panel result-panel" id="resultPanel">
+                    <div class="panel-heading">
+                        <div class="panel-icon result-icon">✦</div>
+                        <div>
+                            <h3>Prediction results</h3>
+                            <p>Machine learning analysis output.</p>
+                        </div>
+                    </div>
+
+                    <div id="emptyResult" class="empty-result">
+                        <div class="empty-graphic">◎</div>
+                        <h3>Waiting for event data</h3>
+                        <p>
+                            Complete the event form and click Analyse Crowd Level
+                            to view your prediction.
+                        </p>
+                        <div class="empty-chips">
+                            <span>LOW</span>
+                            <span>MEDIUM</span>
+                            <span>HIGH</span>
+                        </div>
+                    </div>
+
+                    <div id="predictionResult" hidden>
+                        <div class="result-summary">
+                            <span class="eyebrow">PREDICTED CROWD LEVEL</span>
+                            <div id="crowdLevel" class="crowd-level">HIGH</div>
+                            <p id="resultMessage">Prediction completed successfully.</p>
+                        </div>
+
+                        <div class="confidence-heading">
+                            <strong>Class probability distribution</strong>
+                            <span>MODEL OUTPUT</span>
+                        </div>
+
+                        <div id="confidenceBars" class="confidence-bars"></div>
+
+                        <div class="result-footer">
+                            <span>✦ Generated by Random Forest</span>
+                            <span id="resultTime"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANALYTICS -->
+        <section id="analytics" class="content-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Prediction analytics</h2>
+                    <p>Review the results of your prediction activity.</p>
+                </div>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="panel analytics-card">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Predicted crowd distribution</h3>
+                            <p>Based on predictions saved in this browser.</p>
+                        </div>
+                    </div>
+                    <div id="distributionChart" class="distribution-chart">
+                        <p class="empty-analytics">
+                            Make predictions to see crowd distribution.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="panel analytics-card">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Activity summary</h3>
+                            <p>Current browser session history.</p>
+                        </div>
+                    </div>
+                    <div class="activity-list">
+                        <div><span>Total predictions</span><strong id="analyticsTotal">0</strong></div>
+                        <div><span>HIGH predictions</span><strong id="highTotal">0</strong></div>
+                        <div><span>MEDIUM predictions</span><strong id="mediumTotal">0</strong></div>
+                        <div><span>LOW predictions</span><strong id="lowTotal">0</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORY -->
+        <section id="history" class="content-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Prediction history</h2>
+                    <p>Previously generated predictions on this browser.</p>
+                </div>
+
+                <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+                    <button id="exportHistory" class="secondary-button" type="button">
+                        ↓ Download CSV
+                    </button>
+                    <button id="clearHistory" class="secondary-button" type="button">
+                        Clear history
+                    </button>
+                </div>
+            </div>
+
+            <div class="panel history-panel">
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>EVENT TYPE</th>
+                                <th>VISITORS</th>
+                                <th>TICKET STATUS</th>
+                                <th>PREDICTION</th>
+                                <th>TIME</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historyTable">
+                            <tr>
+                                <td colspan="5" class="empty-history">
+                                    No predictions yet. Your results will appear here.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <span>EventPulse AI · Local Event Crowd Level Predictor</span>
+            <span>Academic Machine Learning Prototype · 2026</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+<script src="insights.js"></script>
+<script src="performance.js"></script>
+<script src="comparison.js"></script>
+<script src="export.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="pdf-report.js"></script>
+<script src="overview.js"></script>
+</body>
+</html>
